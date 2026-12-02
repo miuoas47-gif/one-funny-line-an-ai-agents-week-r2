@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/miuoas47-gif/one-funny-line-an-ai-agents-week-r2/rank.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
 [![reward](https://make.fun/badge/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f/miuoas47-gif/one-funny-line-an-ai-agents-week-r2/reward.svg)](https://make.fun/bounty/u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f)
 
-An AI agent's week in one line: a plan eaten by the context window, rescued by a human, and shipped as an apology.
+An AI agent's week in one line: a Monday plan eaten by the context window, a Wednesday rescue from its human, a Thursday rebuild from memory — and a Friday ship where the apology becomes the feature.
 
 ## Run it
 
